@@ -1,0 +1,121 @@
+/* Estilos generales */
+body {
+    font-family: ARIAL rgb(54, 54, 54), sans-serif;
+    margin: 33;
+    padding: 33;
+    background-color: #3a57ad;
+}
+
+header {
+    background-color: #000000;
+    color: #a73b3b;
+    padding: 2rem;
+    text-align:center;
+}
+
+nav ul {
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: rgb(109, 149, 184);
+    color: rgb(255, 255, 255);
+    font-size: large;
+}
+
+main {
+    padding: 4rem;
+}
+
+/* Sección de contenido principal (dos columnas para resumen y más información) */
+.contenido-principal {
+    display: flex;
+    justify-content:space-evenly;
+    gap: 1rem;
+}
+
+/* Estilo de las secciones */
+section {
+    background-color: #e7edff;
+    margin-bottom: 20px;
+    padding: 1rem;
+    box-shadow: 0 4px 8px rgb(7, 13, 63);
+}
+
+/* Sección de galería de imágenes */
+.galeria .imagenes-galeria {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+}s
+
+.galeria img {
+    max-width: 1000px;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+}
+
+.galeria img:hover {
+    transform: scale(1.05);
+}
+
+/* Testimonios */
+.testimonios {
+    background-color: #c8e2ff;
+}
+
+.testimonio {
+    background-color: #ffffff;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-left: 5px solid #160079;
+}
+
+/* Estadísticas */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+table, th, td {
+    border: 1px solid #b0a2ff;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #4d5fff;
+    color: rgb(196, 231, 255);
+}
+
+tbody tr:nth-child(even) {
+    background-color: #ba9cff;
+}
+
+/* Pie de Página */
+footer {
+    background-color: #333;
+    color: #ffffff;
+    text-align: center;
+    padding: 1rem;
+}
+
+/* Diseño Responsivo */
+@media (max-width: 768px) {
+    .contenido-principal {
+        flex-direction: column;
+    }
+
+    .galeria .imagenes-galeria {
+        flex-direction: column;
+    }
+}
